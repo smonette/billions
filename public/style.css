@@ -1,0 +1,69 @@
+/* CSS files add styling rules to your content */
+@import url('https://fonts.googleapis.com/css?family=Fira+Code&display=swap');
+
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+}
+/*  some basic typography */
+body,
+select,
+input,
+button {
+  font-family: 'Fira Code', monospace;
+  font-size: 16px;
+  line-height: 1.5;
+}
+header,
+main,
+footer {
+  max-width: 760px;
+  margin-right: auto;
+  margin-left: auto;
+  padding: 2rem;
+}
+
+header {
+  font-size: 32px;
+}
+footer {
+  font-size: 14px;
+  color: #666;
+}
+
+.form-row {
+  margin-bottom: 2rem;
+}
+
+select, input {
+  margin-bottom: 1rem;
+}
+
+select {
+  max-width: 100%;
+  background-color: #fff;
+}
+
+input {
+  width:150px;
+  color: #555;
+  line-height: 1.2;
+  outline: none;
+  border: none;
+  border-bottom: 1px solid #000;
+}
+
+button {
+  outline: none;
+  border: 0;
+  
+  background-color: #ccc;
+  padding: .5rem 1rem;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #4ec400;
+}
